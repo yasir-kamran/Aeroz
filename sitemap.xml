@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aeroz.net/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://aeroz.net/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aeroz.net/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aeroz.net/process.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/reviews.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aeroz.net/services.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://aeroz.net/blog/index.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://aeroz.net/blog/hvac-automation-guide.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/missed-call-text-back.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/crm-integration-for-hvac.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/local-seo-automation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/review-request-automation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/quote-follow-up-automation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/maintenance-plan-automation.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/ai-receptionist-for-hvac.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/dispatch-and-crm-workflows.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://aeroz.net/blog/hvac-marketing-dashboard.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
